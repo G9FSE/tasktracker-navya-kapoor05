@@ -30,7 +30,6 @@ const server = http.createServer(async (req, res) => {
   const pathname = parsedUrl.pathname;
   const method = req.method;
 
-  // Set response header
   res.setHeader("Content-Type", "application/json");
 
   try {
@@ -140,3 +139,4 @@ else if (method === "PUT" && pathname === "/tasks") {
 server.listen(PORT, () => {
   console.log(`✅ Server running at http://localhost:${PORT}`);
 });
+
